@@ -21,6 +21,10 @@
 
 <img src="assets/timeline.svg" width="100%" alt="timeline: booth and snag now; restated, neurips 2026 reproductions, partial credit">
 
+### writing
+
+- [partial credit: open models that tell when a source only partly supports a claim](https://huggingface.co/blog/Rockerleo/partial-credit) (with mohit goyal, on Hugging Face)
+
 ### stack
 
 <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,ts,react,nextjs,nodejs,docker,aws,linux,git,vercel&theme=dark" alt="python, pytorch, fastapi, typescript, react, next.js, node.js, docker, aws, linux, git, vercel">
