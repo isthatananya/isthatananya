@@ -17,10 +17,9 @@
   <a href="https://huggingface.co/datasets/isthatananya/neurips-repro-agent-trace"><img src="assets/neurips.svg" width="49%" alt="neurips 2026 reproductions: 3 of 6 papers falsified"></a>
 </p>
 
-### now
+### timeline
 
-- **[snag](https://github.com/isthatananya/snag)**: a check-engine light for coding agents. a Claude Code hook, an MCP server and an RL environment, all built from real runs
-- **booth**: live captions in every listener's language, on open-weight models (building)
+<img src="assets/timeline.svg" width="100%" alt="timeline: booth and snag now; restated, neurips 2026 reproductions, partial credit, clarifyed ai, iit madras">
 
 ### stack
 
