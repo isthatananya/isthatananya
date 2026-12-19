@@ -22,11 +22,6 @@
 - **[snag](https://github.com/isthatananya/snag)**: a check-engine light for coding agents. a Claude Code hook, an MCP server and an RL environment, all built from real runs
 - **booth**: live captions in every listener's language, on open-weight models (building)
 
-### merged
-
-- **[hermes eye memory](https://github.com/isthatananya/hermes-eye-memory)** in the Nous Research Hermes plugin catalog: local photo search with CLIP and on-device OCR
-- **[selfgraph #1770](https://github.com/hydra-db/selfgraph/pull/1770)**: evidence quotes are now checked against the source text
-
 ### stack
 
 <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,ts,react,nextjs,nodejs,docker,aws,linux,git,vercel&theme=dark" alt="python, pytorch, fastapi, typescript, react, next.js, node.js, docker, aws, linux, git, vercel">
