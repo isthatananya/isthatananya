@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="550" viewBox="0 0 920 550">
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="36" x2="0" y2="492"><stop offset="0" stop-color="#E0102B"/><stop offset=".3" stop-color="#E0102B" stop-opacity=".5"/><stop offset="1" stop-color="#30363d"/></linearGradient>
+<style>.p{animation:p 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes p{0%,100%{opacity:.2;transform:scale(1)}50%{opacity:.55;transform:scale(1.9)}}</style></defs>
+<rect x=".5" y=".5" width="919" height="549" rx="12" fill="#0d1117" stroke="#30363d"/>
+<line x1="170" y1="36" x2="170" y2="492" stroke="url(#g)" stroke-width="2"/>
+<text x="146" y="41" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#E0102B">now</text>
+<circle cx="170" cy="36" r="8" fill="#E0102B" class="p"/><circle cx="170" cy="36" r="6" fill="#E0102B"/>
+<text x="196" y="42" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">booth</text>
+<text x="890" y="41" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#E0102B">building</text>
+<text x="196" y="66" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#9198a1">live captions in every listener's language, on open-weight models</text>
+<text x="146" y="117" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#E0102B">now</text>
+<circle cx="170" cy="112" r="8" fill="#E0102B" class="p"/><circle cx="170" cy="112" r="6" fill="#E0102B"/>
+<text x="196" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">snag</text>
+<text x="890" y="117" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#E0102B">open source</text>
+<text x="196" y="142" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#9198a1">check-engine light for coding agents: 28,165 runs, MCP server, RL environment</text>
+<text x="146" y="193" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#7d8590">dec 2026</text>
+<circle cx="170" cy="188" r="6" fill="#0d1117" stroke="#6e7681" stroke-width="2"/>
+<text x="196" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">restated</text>
+<text x="890" y="193" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#9198a1">+16.7 pp</text>
+<text x="196" y="218" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#9198a1">SEC figures as originally reported or restated, beating vector RAG on FinanceBench</text>
+<text x="146" y="269" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#7d8590">dec 2026</text>
+<circle cx="170" cy="264" r="6" fill="#0d1117" stroke="#6e7681" stroke-width="2"/>
+<text x="196" y="270" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">neurips 2026 reproductions</text>
+<text x="890" y="269" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#9198a1">3 falsified</text>
+<text x="196" y="294" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#9198a1">6 papers rerun end to end on Modal and Hugging Face Jobs; 2 verified</text>
+<text x="146" y="345" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#7d8590">nov 2026</text>
+<circle cx="170" cy="340" r="6" fill="#0d1117" stroke="#6e7681" stroke-width="2"/>
+<text x="196" y="346" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">partial credit</text>
+<text x="890" y="345" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#9198a1">0.749 F1</text>
+<text x="196" y="370" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#9198a1">7 post-trained Qwen3s judging citation support, within 0.01 of Claude Opus 5.5</text>
+<text x="146" y="421" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#7d8590">mar to sep 2026</text>
+<circle cx="170" cy="416" r="6" fill="#0d1117" stroke="#6e7681" stroke-width="2"/>
+<text x="196" y="422" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">clarifyed ai</text>
+<text x="890" y="421" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#9198a1">backend and ai</text>
+<text x="196" y="446" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#9198a1">student-memory service and agent pipeline behind a live voice tutor</text>
+<text x="146" y="497" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#7d8590">jun to aug 2025</text>
+<circle cx="170" cy="492" r="6" fill="#0d1117" stroke="#6e7681" stroke-width="2"/>
+<text x="196" y="498" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">iit madras</text>
+<text x="890" y="497" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#9198a1">research intern</text>
+<text x="196" y="522" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#9198a1">fractal interpolation and iterated function systems</text>
+</svg>
