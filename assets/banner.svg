@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#21262d"/></pattern>
+<style>
+.draw{stroke-dasharray:300;stroke-dashoffset:0;animation:draw 4s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:300}45%,100%{stroke-dashoffset:0}}
+.pulse{transform-origin:1040px 235px;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.25;transform:scale(1)}50%{opacity:.6;transform:scale(1.6)}}
+</style></defs>
+<rect width="1200" height="300" rx="16" fill="#0d1117"/>
+<rect width="1200" height="300" rx="16" fill="url(#d)"/>
+<rect x=".5" y=".5" width="1199" height="299" rx="16" fill="none" stroke="#30363d"/>
+<text x="60" y="72" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="16" fill="#7d8590">~/isthatananya</text>
+<text x="60" y="140" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="54" font-weight="700" fill="#e6edf3">ananya bhattacharya</text>
+<text x="60" y="186" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#9198a1">i build llm agents and the evals</text>
+<text x="60" y="216" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#9198a1">that tell you when they fail.</text>
+<text x="60" y="262" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="15" fill="#7d8590">agents <tspan fill="#E0102B">/</tspan> evals <tspan fill="#E0102B">/</tspan> post-training <tspan fill="#E0102B">/</tspan> knowledge graphs</text>
+<line x1="680" y1="150" x2="770" y2="95" stroke="#30363d" stroke-width="2"/><line x1="680" y1="150" x2="770" y2="205" stroke="#30363d" stroke-width="2"/><line x1="770" y1="95" x2="860" y2="70" stroke="#30363d" stroke-width="2"/><line x1="770" y1="95" x2="860" y2="140" stroke="#30363d" stroke-width="2"/><line x1="770" y1="205" x2="860" y2="140" stroke="#30363d" stroke-width="2"/><line x1="860" y1="140" x2="950" y2="100" stroke="#30363d" stroke-width="2"/><line x1="860" y1="70" x2="950" y2="100" stroke="#30363d" stroke-width="2"/><line x1="950" y1="100" x2="1040" y2="62" stroke="#30363d" stroke-width="2"/><line x1="950" y1="100" x2="1040" y2="140" stroke="#30363d" stroke-width="2"/><line x1="1040" y1="140" x2="1130" y2="100" stroke="#30363d" stroke-width="2"/><line x1="1040" y1="62" x2="1130" y2="100" stroke="#30363d" stroke-width="2"/><line x1="860" y1="140" x2="950" y2="180" stroke="#30363d" stroke-width="2"/><line x1="950" y1="180" x2="1040" y2="140" stroke="#30363d" stroke-width="2"/>
+<path d="M770 205 L860 235 L1040 235" fill="none" stroke="#E0102B" stroke-width="2.5" class="draw"/>
+<circle cx="680" cy="150" r="7" fill="#161b22" stroke="#484f58" stroke-width="2"/><circle cx="770" cy="95" r="7" fill="#161b22" stroke="#484f58" stroke-width="2"/><circle cx="770" cy="205" r="7" fill="#0d1117" stroke="#E0102B" stroke-width="2.5"/><circle cx="860" cy="70" r="7" fill="#161b22" stroke="#484f58" stroke-width="2"/><circle cx="860" cy="140" r="7" fill="#161b22" stroke="#484f58" stroke-width="2"/><circle cx="860" cy="235" r="7" fill="#0d1117" stroke="#E0102B" stroke-width="2.5"/><circle cx="950" cy="100" r="7" fill="#161b22" stroke="#484f58" stroke-width="2"/><circle cx="950" cy="180" r="7" fill="#161b22" stroke="#484f58" stroke-width="2"/><circle cx="1040" cy="62" r="7" fill="#161b22" stroke="#484f58" stroke-width="2"/><circle cx="1040" cy="140" r="7" fill="#161b22" stroke="#484f58" stroke-width="2"/><circle cx="1130" cy="100" r="11" fill="#0d1117" stroke="#e6edf3" stroke-width="2.5"/><circle cx="1130" cy="100" r="4.5" fill="#e6edf3"/>
+<circle cx="1040" cy="235" r="11" fill="#E0102B" class="pulse"/>
+<circle cx="1040" cy="235" r="8" fill="#E0102B"/>
+<text x="1060" y="240" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#E0102B">no return</text>
+<text x="1148" y="105" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#e6edf3">win</text>
+<text x="658" y="290" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#484f58">one task, every run merged: where winners and losers split</text>
+</svg>
