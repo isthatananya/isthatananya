@@ -19,7 +19,7 @@
 
 ### timeline
 
-<img src="assets/timeline.svg" width="100%" alt="timeline: booth and snag now; restated, neurips 2026 reproductions, partial credit, clarifyed ai, iit madras">
+<img src="assets/timeline.svg" width="100%" alt="timeline: booth and snag now; restated, neurips 2026 reproductions, partial credit">
 
 ### stack
 
