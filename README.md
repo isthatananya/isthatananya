@@ -19,7 +19,9 @@
 
 ### timeline
 
-<img src="assets/timeline.svg" width="100%" alt="timeline: booth and snag now; restated, neurips 2026 reproductions, partial credit">
+<img src="assets/timeline.svg" width="100%" alt="timeline: booth live and snag now; restated, neurips 2026 reproductions, partial credit">
+
+<sub>try them live: <a href="https://booth-red.vercel.app/r/demo">booth demo room</a> · <a href="https://snagcheck.vercel.app">snag</a> · <a href="https://restated-filings.vercel.app">restated</a></sub>
 
 ### writing
 
